@@ -181,7 +181,7 @@
 <p>再看国内。拿吉隆坡机房（IP 72.61.127.16）来说，国内本地 ping 17 个包全部回来，一个没丢，最短 283ms、最长 343ms、平均 317ms。新加坡机房那次测评平均延迟 233.5ms，三网去程都在绕路，电信走广州出口经东京、新加坡再到机房，联通从北京走 AS4837 出去，路径差不多。绕路是海外机房对国内的普遍问题，Hostinger 也没能例外。</p>
 
 <figure>
-  <img src="https://aka.doubaocdn.com/s/gc1CMbTtmO" alt="Hostinger 吉隆坡机房国内 ping 测试，17 个包 0% 丢包" style="max-width:100%;height:auto;" />
+  <img src="https://raw.githubusercontent.com/vps-top10/vps-top/refs/heads/main/linode-create.jpg" alt="Hostinger 吉隆坡机房国内 ping 测试，17 个包 0% 丢包" style="max-width:100%;height:auto;" />
   <figcaption>吉隆坡机房国内 ping：17 个包全部回来，0% 丢包，平均 317ms，波动不大</figcaption>
 </figure>
 
