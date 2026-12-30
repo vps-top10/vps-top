@@ -57,7 +57,7 @@
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">4 TB</td>
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">$6.49/月</td>
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">$11.99/月</td>
-      <td style="border:1px solid #ccc;padding:8px;text-align:center;"><a href="https://www.hostinger.com/vps-hosting?ref=【你的联盟ID】" rel="nofollow sponsored">立即购买</a></td>
+      <td style="border:1px solid #ccc;padding:8px;text-align:center;"><a href="https://www.vultr.com/?ref=9919881" rel="nofollow sponsored">立即购买</a></td>
     </tr>
     <tr>
       <td style="border:1px solid #ccc;padding:8px;">KVM 2（最热门）</td>
@@ -67,7 +67,7 @@
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">8 TB</td>
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">$8.99/月</td>
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">$14.99/月</td>
-      <td style="border:1px solid #ccc;padding:8px;text-align:center;"><a href="https://www.hostinger.com/vps-hosting?ref=【你的联盟ID】" rel="nofollow sponsored">立即购买</a></td>
+      <td style="border:1px solid #ccc;padding:8px;text-align:center;"><a href="https://www.vultr.com/?ref=9919881" rel="nofollow sponsored">立即购买</a></td>
     </tr>
     <tr>
       <td style="border:1px solid #ccc;padding:8px;">KVM 4</td>
@@ -77,7 +77,7 @@
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">16 TB</td>
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">$12.99/月</td>
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">$28.99/月</td>
-      <td style="border:1px solid #ccc;padding:8px;text-align:center;"><a href="https://www.hostinger.com/vps-hosting?ref=【你的联盟ID】" rel="nofollow sponsored">立即购买</a></td>
+      <td style="border:1px solid #ccc;padding:8px;text-align:center;"><a href="https://www.vultr.com/?ref=9919881" rel="nofollow sponsored">立即购买</a></td>
     </tr>
     <tr>
       <td style="border:1px solid #ccc;padding:8px;">KVM 8</td>
@@ -87,7 +87,7 @@
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">32 TB</td>
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">$25.99/月</td>
       <td style="border:1px solid #ccc;padding:8px;text-align:center;">$49.99/月</td>
-      <td style="border:1px solid #ccc;padding:8px;text-align:center;"><a href="https://www.hostinger.com/vps-hosting?ref=【你的联盟ID】" rel="nofollow sponsored">立即购买</a></td>
+      <td style="border:1px solid #ccc;padding:8px;text-align:center;"><a href="https://www.vultr.com/?ref=9919881" rel="nofollow sponsored">立即购买</a></td>
     </tr>
   </tbody>
 </table>
@@ -112,7 +112,7 @@
 
 <p>什么情况别买？访客 90% 在国内，200ms 的延迟绕不过去，去看国内云或 CN2 线路的商家。只想用宝塔、不碰命令行，面板里一半能力你用不上，钱花得有点冤。预算压到极致的，它最低配就是 4G 内存，比 1 核 1G 的老套餐贵，值不值看你要不要那点内存。</p>
 
-<p><a href="https://www.hostinger.com/vps-hosting?ref=【你的联盟ID】" rel="nofollow sponsored"><strong>👉 先看当前活动价再决定买哪一档</strong></a></p>
+<p><a href="https://www.vultr.com/?ref=9919881" rel="nofollow sponsored"><strong>👉 先看当前活动价再决定买哪一档</strong></a></p>
 
 <h2>总结与购买建议</h2>
 
@@ -122,7 +122,7 @@
 
 <p>预算真的紧，或者只是想练手、跑个单站，KVM 1 也能用，$6.49 拿到 4G 内存，比 DigitalOcean 那个 1G 内存的 6 美元机器厚道得多。只有一种情况我建议直接上 KVM 4：你手上同时管着好几个客户网站，或者跑数据库吃内存的项目，那时候 16G 内存和 4 核才真的宽裕，省下的折腾时间比省下的十几美元值钱。</p>
 
-<p><a href="https://www.hostinger.com/vps-hosting?ref=【你的联盟ID】" rel="nofollow sponsored"><strong>👉 点这里看 KVM 2 当前活动价（走这个链接通常带额外折扣）</strong></a></p>
+<p><a href="https://www.vultr.com/?ref=9919881" rel="nofollow sponsored"><strong>👉 点这里看 KVM 2 当前活动价（走这个链接通常带额外折扣）</strong></a></p>
 
 <h3>相关优惠信息/折扣码</h3>
 
@@ -257,4 +257,4 @@
 
 <p><strong>问：和 Vultr、DigitalOcean 比怎么选？</strong><br />答：要面板、要省心、要便宜内存，选 Hostinger；要按小时计费、要自己完全掌控、要跑自动化脚本，选 Vultr 或 DO。三家都能用，选哪家取决于你更怕麻烦还是更怕花钱。</p>
 
-<p><a href="https://www.hostinger.com/vps-hosting?ref=【你的联盟ID】" rel="nofollow sponsored"><strong>👉 查看 Hostinger VPS 最新套餐与折扣价</strong></a></p>
+<p><a href="https://www.vultr.com/?ref=9919881" rel="nofollow sponsored"><strong>👉 查看 Hostinger VPS 最新套餐与折扣价</strong></a></p>
